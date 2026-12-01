@@ -216,11 +216,13 @@
 			<Subsystem>Финансы</Subsystem>
 			<Role>МенеджерПоПродажам</Role>
 			<Role>Администратор</Role>
+			<CommonModule>РаботаСRESTAPI</CommonModule>
 			<Constant>НазваниеОрганизации</Constant>
 			<Constant>ВалютаУчета</Constant>
 			<Catalog>Валюты</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Номенклатура</Catalog>
+			<Catalog>ПользователиСервиса</Catalog>
 			<Document>РеализацияТоваровУслуг</Document>
 			<Enum>ТипыНоменклатуры</Enum>
 			<Report>АнализПродаж</Report>
